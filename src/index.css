@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --maroon: #6b1327;
+  --deep-red: #8a1c34;
+  --gold: #d4a441;
+  --gold-light: #f0d896;
+  --cream: #fbf3e3;
+  --marigold: #e8862c;
+  --thread-red: #b7223a;
+  --thread-gold: #eec463;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: var(--maroon);
+  overflow-x: hidden;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(40px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes swing {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); opacity: 0.6; }
+  50% { transform: translateY(8px); opacity: 1; }
+}
+
+@keyframes floatAnim {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(15deg); }
+}
+
+@keyframes confettiFall {
+  to { transform: translateY(110vh) rotate(360deg); opacity: 0.2; }
+}
+
+.animate-rise {
+  animation: rise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.animate-swing {
+  animation: swing 4s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-bob {
+  animation: bob 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: floatAnim 10s ease-in-out infinite;
+}
+
+.confetti-item {
+  position: fixed;
+  top: -20px;
+  z-index: 2000;
+  pointer-events: none;
+  animation: confettiFall linear forwards;
+}

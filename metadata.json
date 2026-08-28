@@ -1,0 +1,6 @@
+{
+  "name": "Raksha Bandhan Celebration",
+  "description": "An interactive Raksha Bandhan celebration in English dedicated to sisters with heartfelt gratitude, sacred promises of always standing by them and helping in every task, interactive ritual pooja thali, and shagun blessings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
